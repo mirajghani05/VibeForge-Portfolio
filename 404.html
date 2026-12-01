@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Page not found - Miraj Ghani Portfolio">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0d10">
+  <title>404 | Page Not Found - Miraj Ghani</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+    }
+    .error-card {
+      max-width: 680px;
+      padding: 3rem 2rem;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .error-code {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(4.5rem, 12vw, 8rem);
+      line-height: 0.9;
+      letter-spacing: -0.04em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .error-card h1 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+    .error-card p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 2rem;
+      max-width: 34rem;
+      margin-inline: auto;
+    }
+    .error-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    @media (max-width: 560px) {
+      .error-card { padding: 2.5rem 1.25rem; }
+      .error-actions { flex-direction: column; }
+      .error-actions .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+
+  <main class="error-page">
+    <div class="error-card">
+      <p class="eyebrow">Page Not Found</p>
+      <div class="error-code">404</div>
+      <h1>This page wandered off.</h1>
+      <p>The page you're looking for doesn't exist or may have been moved. Let's get you back to the portfolio.</p>
+      <div class="error-actions">
+        <a class="btn btn-primary" href="index.html">Go to Homepage</a>
+        <a class="btn btn-ghost" href="index.html#contact">Contact Me</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
