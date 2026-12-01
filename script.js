@@ -250,7 +250,7 @@
         );
         form.reset();
         [nameField, emailField, subjectField, messageField].forEach(clearValidity);
-        setStatus('Message sent successfully! Thank you for reaching out. I’ll get back to you soon.', 'success');
+        setStatus('Message sent successfully! Thank you for reaching out. I will get back to you soon.', 'success');
       } catch (err) {
         console.error('EmailJS send failed:', err);
         setStatus('Sorry, your message could not be sent right now. Please try again later or use the direct email option.', 'error');
